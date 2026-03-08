@@ -1,0 +1,3 @@
+export const containerStyle = { display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: '100vh', backgroundColor: '#f0f0f0', fontFamily: 'sans-serif', margin: 0, padding: 0 };
+export const mobileMockupStyle = { width: '375px', height: '812px', maxHeight: '100vh', backgroundColor: '#fff', borderRadius: '20px', boxShadow: '0px 10px 30px rgba(0,0,0,0.1)', overflow: 'hidden', display: 'flex', flexDirection: 'column', position: 'relative' };
+export const buttonBase = { width: '100%', padding: '16px', border: 'none', borderRadius: '6px', fontWeight: '600', fontSize: '16px', cursor: 'pointer', boxSizing: 'border-box' };
